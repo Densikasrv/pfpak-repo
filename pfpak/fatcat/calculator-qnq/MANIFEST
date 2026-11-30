@@ -7,5 +7,5 @@ depends:
 files:
 /apps/calculator/APP.MANIFEST
 /apps/calculator/icon.bmp
-/apps/calculator/calculator.elf
+/apps/calculator/Calculator.elf
 /apps/calculator/calculator.qnq
