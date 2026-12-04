@@ -1,0 +1,10 @@
+name: gears-tinygl
+version: 1.0.0
+maintainer: Densikasrv
+description: Gears 3D demo using TinyGL for Perfix
+size: 39658
+depends: tinygl
+files:
+/apps/gears/APP.MANIFEST
+/apps/gears/Gears.elf
+/apps/gears/icon.bmp

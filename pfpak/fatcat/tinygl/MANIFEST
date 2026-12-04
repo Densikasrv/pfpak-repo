@@ -1,0 +1,12 @@
+name: tinygl
+version: 0.4.1
+maintainer: Densikasrv
+description: TinyGL 0.4.1 software OpenGL subset for Perfix
+size: 47881
+depends:
+files:
+/usr/include/GL/gl.h
+/usr/include/tinygl.h
+/usr/lib/libtinygl.a
+/usr/share/doc/tinygl/LICENSE
+/usr/share/doc/tinygl/README
