@@ -1,8 +1,8 @@
 name: doom
-version: 1.0.0
+version: 1.0.1
 maintainer: Densikasrv
 description: DOOM (shareware) ported with doomgeneric for Perfix
-size: 2012944
+size: 2013244
 depends:
 files:
 /apps/doom/APP.MANIFEST
