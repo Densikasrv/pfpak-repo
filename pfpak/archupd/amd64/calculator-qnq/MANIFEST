@@ -1,0 +1,11 @@
+name: calculator-qnq
+version: 1.0.0
+maintainer: neepKIT
+description: A QnQ Language Calculator for Perfix
+size: 14577
+depends:
+files:
+/apps/calculator/APP.MANIFEST
+/apps/calculator/icon.bmp
+/apps/calculator/Calculator.elf
+/apps/calculator/calculator.qnq

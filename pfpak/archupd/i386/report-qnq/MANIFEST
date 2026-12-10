@@ -1,0 +1,11 @@
+name: report-qnq
+version: 1.0.0
+maintainer: neepKIT
+description: IDK
+size: 14817
+depends:
+files:
+/apps/report/APP.MANIFEST
+/apps/report/icon.bmp
+/apps/report/Report.elf
+/apps/report/report.qnq

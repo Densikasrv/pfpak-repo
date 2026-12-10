@@ -1,0 +1,11 @@
+name: hello-qnq
+version: 1.0.0
+maintainer: neepKIT
+description: hello in QnQ
+size: 13752
+depends:
+files:
+/apps/hello/APP.MANIFEST
+/apps/hello/icon.bmp
+/apps/hello/Hello.elf
+/apps/hello/hello.qnq

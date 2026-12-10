@@ -1,0 +1,9 @@
+AppName: Calculator
+AppID: qnq.calculator
+Version: 1.0.0
+Executable: /apps/calculator/Calculator.elf
+Icon: /apps/calculator/icon.bmp
+Category: Utility
+ShowInDock: true
+ShowInPerforator: true
+Console: true

@@ -1,0 +1,10 @@
+name: versyx-qnq
+version: 1.0.0
+maintainer: neepKIT
+description: A QnQ Language IDE for Perfix
+size: 16300
+depends:
+files:
+/apps/versyx/APP.MANIFEST
+/apps/versyx/icon.bmp
+/apps/versyx/VersyxOne.elf

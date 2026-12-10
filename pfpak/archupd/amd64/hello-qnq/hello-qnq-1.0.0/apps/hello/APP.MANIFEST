@@ -1,0 +1,9 @@
+AppName: Hello
+AppID: qnq.hello
+Version: 1.0.0
+Executable: /apps/hello/Hello.elf
+Icon: /apps/hello/icon.bmp
+Category: Utility
+ShowInDock: true
+ShowInPerforator: true
+Console: true

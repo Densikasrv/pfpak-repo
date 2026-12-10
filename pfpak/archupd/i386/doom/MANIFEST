@@ -1,0 +1,14 @@
+name: doom
+version: 1.0.3
+maintainer: Densikasrv
+description: DOOM (shareware) ported with doomgeneric, with AC'97 sound effects
+size: 2013470
+depends:
+files:
+/apps/doom/APP.MANIFEST
+/apps/doom/Doom.elf
+/apps/doom/README.txt
+/apps/doom/doom1.wad
+/apps/doom/doom1_2.wad
+/apps/doom/doom1_3.wad
+/apps/doom/icon.bmp

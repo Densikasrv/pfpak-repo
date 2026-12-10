@@ -1,0 +1,8 @@
+AppName: QnQ Versyx One
+AppID: qnq.versyx
+Version: 1.0.0
+Executable: /apps/versyx/VersyxOne.elf
+Icon: /apps/versyx/icon.bmp
+Category: Utility
+ShowInDock: true
+ShowInPerforator: true
