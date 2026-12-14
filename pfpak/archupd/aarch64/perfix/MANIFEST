@@ -1,8 +1,8 @@
 name: perfix
-version: 0.4.1
+version: 0.4.2
 maintainer: Densikasrv
 description: The main file of perfix, if you need to update perfix you don't have to reinstall the system anymore! just run elev pfpak upgrade perfix.
-size: 603869
+size: 613049
 depends:
 files:
 /PERFIX.IMG.gz
